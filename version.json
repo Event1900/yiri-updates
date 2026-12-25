@@ -1,8 +1,8 @@
 {
-  "versionName": "1.1.6",
-  "versionCode": 39,
+  "versionName": "1.1.7",
+  "versionCode": 40,
   "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64",
-  "notes": "再次修复专注页「番茄 / 秒表 / 计时」分段行：固定在全屏页顶部同一位置，三种模式位置、宽度、高度完全一致，切换不再跳动。",
+  "notes": "天气默认城市调整：新安装时默认显示北京市，并弹窗请求定位权限，允许后自动更新为当前位置天气；已有保存城市保持不变、不弹窗。",
   "size": 248427,
-  "sha256": "20ee9a58f64662f5052b56c663b018db7e9e3b6130dfeb2c718cb83ed812b5e3"
+  "sha256": "cc7a4b0b73594083dfdb4fc5a21d2908efcb75c2890d752aa52a4eedf4e0193f"
 }
