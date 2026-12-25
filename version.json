@@ -1,9 +1,9 @@
 {
   "versionName": "1.1.7",
-  "versionCode": 47,
+  "versionCode": 48,
   "buildDate": "12.26",
   "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64",
-  "notes": "修复支付宝账单导入页脚识别：文件末尾带逗号的页脚/说明行自动跳过，不再误报「收/支无法识别」；斜线日期等格式兼容保持不变。",
-  "size": 252523,
-  "sha256": "c8e51b74043636b7bf629bb0034684adadf7afb96ccac4cb9e7a5bc0c6935e83"
+  "notes": "状态显示加图标与文字标签，不只靠颜色深浅区分：待办已逾期显示红色「⚠ 已逾期 X 天」、今天到期/已完成有文字标签；专注进行中/已暂停、闹钟已开启/已关闭、日程待提醒/已提醒都标明文字；记账支出「-」收入「+」并在账单副行标明支出/收入；开关与选中项状态更清楚。",
+  "size": 256619,
+  "sha256": "ec44d0eeb4873e25706e9b2734d13408305ab5735f435e858e1c75fa6aee2749"
 }
