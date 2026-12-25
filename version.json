@@ -1,8 +1,8 @@
 {
   "versionName": "1.1.6",
-  "versionCode": 38,
+  "versionCode": 39,
   "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64",
-  "notes": "修复专注页「番茄 / 秒表 / 计时」分段切换在不同模式下高度不一致的问题，切换时不再跳动。",
+  "notes": "再次修复专注页「番茄 / 秒表 / 计时」分段行：固定在全屏页顶部同一位置，三种模式位置、宽度、高度完全一致，切换不再跳动。",
   "size": 248427,
-  "sha256": "8511dcb0266dca4b94b0946647aae533c578be7fee90d6c1187052dbd2413e5c"
+  "sha256": "20ee9a58f64662f5052b56c663b018db7e9e3b6130dfeb2c718cb83ed812b5e3"
 }
