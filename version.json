@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.7",
-  "versionCode": 51,
+  "versionName": "1.1.008",
+  "versionCode": 52,
   "buildDate": "12.26",
   "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64",
-  "notes": "首次打开且无数据时有三步新手引导（看今日、从待办开始专注、记账先确认），每步可跳过、不制造示例数据，老用户不强制弹出，通用设置可重新查看；引导完成或跳过后再询问定位天气。",
+  "notes": "新版本规则：每次更改都可以升版，补丁号三位数递增（V1.1.008、V1.1.009…），升到 V1.1.100 后下一次升 V1.2.000，版本号显示统一用大写 V。汇总近期变动：状态图标与文字标签、首页固定常用功能、首次三步引导。",
   "size": 260715,
-  "sha256": "3a9fe2cad74325e4d07e52be5950519695f3524f1c742d96a823379467578a84"
+  "sha256": "91881557f93d254dca40adf631e513f1259f99299fecdf20d189fbe4783e55c0"
 }
