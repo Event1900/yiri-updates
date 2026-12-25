@@ -1,8 +1,8 @@
 {
   "versionName": "1.1.7",
-  "versionCode": 40,
+  "versionCode": 41,
   "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64",
-  "notes": "天气默认城市调整：新安装时默认显示北京市，并弹窗请求定位权限，允许后自动更新为当前位置天气；已有保存城市保持不变、不弹窗。",
+  "notes": "天气定位统一逻辑（所有手机一致，不分新装和老用户）：更新后首次打开先默认北京市并弹窗请求定位，允许后自动更新为当前位置天气，已有定位权限则自动定位，拒绝或失败保持北京市；处理后定位到或手动选的城市会保存保持，不再重置、不再弹窗。",
   "size": 248427,
-  "sha256": "cc7a4b0b73594083dfdb4fc5a21d2908efcb75c2890d752aa52a4eedf4e0193f"
+  "sha256": "c7811c77b704564dd0c81b5ba9c83c808e7fdc4a54a18858e90ebfbb09b85ba4"
 }
