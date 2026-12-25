@@ -1,8 +1,8 @@
 {
   "versionName": "1.1.7",
-  "versionCode": 42,
+  "versionCode": 43,
   "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64",
-  "notes": "「更多」里的设置页改名为「通用设置」；修复换默认铃声后铃声名字不立即刷新的问题，选完新铃声名字马上更新。",
-  "size": 248427,
-  "sha256": "ee2ca2c26a70e5ff7ec13e5a80037daeafd3dd53da285466caa38725aaa5c0d5"
+  "notes": "专注页统一叫「专注」；修复专注与计时结束不响铃：到点响铃、震动并通知，前台、后台、锁屏都响，点停止或通知即可停；通用设置可分别设置专注铃声与计时铃声（默认跟随默认铃声，可选内置或系统铃声）。",
+  "size": 252523,
+  "sha256": "cb178d68eacea93fcbb71a45a5b5299169e20824911805079ad20d9bcf7dddad"
 }
