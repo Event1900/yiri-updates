@@ -1,9 +1,9 @@
 {
   "versionName": "1.1.7",
-  "versionCode": 46,
+  "versionCode": 47,
   "buildDate": "12.26",
   "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64",
-  "notes": "修复支付宝账单导入：兼容斜线日期（如 2026/12/25、2026/1/5）与横线日期、只有日期、带秒数等格式，文件末尾说明行与「不计收支」记录自动跳过、不再误报无法识别；无法识别会分开说明是日期还是金额问题。",
+  "notes": "修复支付宝账单导入页脚识别：文件末尾带逗号的页脚/说明行自动跳过，不再误报「收/支无法识别」；斜线日期等格式兼容保持不变。",
   "size": 252523,
-  "sha256": "c1b5d9e60b3289c20df148318ed54106892fce5604ce7e1767c554c18d9efb96"
+  "sha256": "c8e51b74043636b7bf629bb0034684adadf7afb96ccac4cb9e7a5bc0c6935e83"
 }
