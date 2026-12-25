@@ -3,6 +3,6 @@
   "versionCode": 36,
   "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64",
   "notes": "新增应用内检查更新：有新版本可直接在软件里下载覆盖安装。",
-  "size": 0,
-  "sha256": ""
+  "size": 244331,
+  "sha256": "46da42daae8b25910dca503c164bfbfa9539bb3411a96ad2430f5083af3d1dae"
 }
