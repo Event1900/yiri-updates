@@ -1,8 +1,8 @@
 {
   "versionName": "1.1.6",
-  "versionCode": 36,
+  "versionCode": 37,
   "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64",
-  "notes": "新增应用内检查更新：有新版本可直接在软件里下载覆盖安装。",
-  "size": 244331,
-  "sha256": "46da42daae8b25910dca503c164bfbfa9539bb3411a96ad2430f5083af3d1dae"
+  "notes": "新增秒表与计时：专注页顶部可切换「番茄 / 秒表 / 计时」；秒表可计次看圈速，计时有常用预设和自定义时长，到点响铃、震动并通知，锁屏也能提醒。",
+  "size": 248427,
+  "sha256": "9cdeb13cdee99bee3024c34612aaa3f193c301ef28ca0d8c57b67e1020b168cf"
 }
