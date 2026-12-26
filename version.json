@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.008",
-  "versionCode": 52,
+  "versionName": "1.1.009",
+  "versionCode": 53,
   "buildDate": "12.26",
-  "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64",
-  "notes": "新版本规则：每次更改都可以升版，补丁号三位数递增（V1.1.008、V1.1.009…），升到 V1.1.100 后下一次升 V1.2.000，版本号显示统一用大写 V。汇总近期变动：状态图标与文字标签、首页固定常用功能、首次三步引导。",
-  "size": 260715,
-  "sha256": "91881557f93d254dca40adf631e513f1259f99299fecdf20d189fbe4783e55c0"
+  "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64?v=53",
+  "notes": "一句话记账整批撤销：日常一句话记账仍直接入账不加确认，记完提示停留 6 秒并带「撤销」入口，一句话生成多笔时一次撤销整批（只删本次生成的账单，统计同步更新）；新手引导里一句话记账先预览确认的路径不变。",
+  "size": 264811,
+  "sha256": "793db22c91ca1a14707d23403b6efe999a05e448dd087909f9b0d597fbd82ec6"
 }
