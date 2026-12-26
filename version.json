@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.009",
-  "versionCode": 53,
+  "versionName": "1.1.010",
+  "versionCode": 54,
   "buildDate": "12.26",
-  "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64?v=53",
-  "notes": "一句话记账整批撤销：日常一句话记账仍直接入账不加确认，记完提示停留 6 秒并带「撤销」入口，一句话生成多笔时一次撤销整批（只删本次生成的账单，统计同步更新）；新手引导里一句话记账先预览确认的路径不变。",
-  "size": 264811,
-  "sha256": "793db22c91ca1a14707d23403b6efe999a05e448dd087909f9b0d597fbd82ec6"
+  "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64?v=54",
+  "notes": "新增订阅模块（记账页「账单 / 订阅」切换）：订阅可增删改、暂停、取消，只预测和提醒、不自动入账，到期标记已缴费确认后才生成账单（或人工关联已有账单）并关闭本周期；统计区分本月预估扣款与月均摊，含未来 12 个月扣款图；今日页 7 天内有扣款时露下一笔，固定常用候选新增订阅。",
+  "size": 273003,
+  "sha256": "1da9aea51f851f905afd084b475b57b7757963238b4d449afabc3ffb9f493726"
 }
