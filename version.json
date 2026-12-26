@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.011",
-  "versionCode": 55,
+  "versionName": "1.1.012",
+  "versionCode": 56,
   "buildDate": "12.26",
-  "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64?v=55",
-  "notes": "订阅页美观优化：卡片分层留白，未来12个月图细柱、月份间隔显示、月均线加标注、逐月折叠只显有扣款月份；详情分组留白、标签值对齐不折行、未来扣款近3次可展开、底部操作完整可见。功能口径不变。",
-  "size": 273003,
-  "sha256": "8c543f4f257d57b85ec40833a796fdca952ebbbe308129ef48ef6a93d0712f48"
+  "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64?v=56",
+  "notes": "Dayfold V1.1.012 满十打包：改名并更换包名与签名，等于新应用，不能应用内覆盖更新——先在旧版导出备份，卸载旧版，手动安装本版后导入恢复，权限需重新允许。另含更新日志排版、天气跳转系统天气、日历跨月补齐、记账自动分类规则、提醒自检、备份提醒、全 App 视觉统一、铃声集成入口。",
+  "size": 277101,
+  "sha256": "276eb2ebdd958502d9101e8964f5df3873e058da411036eb32ffdf8a1c83aa39"
 }
