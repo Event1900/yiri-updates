@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.012",
-  "versionCode": 56,
-  "buildDate": "12.26",
-  "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64?v=56",
-  "notes": "Dayfold V1.1.012 满十打包：改名并更换包名与签名，等于新应用，不能应用内覆盖更新——先在旧版导出备份，卸载旧版，手动安装本版后导入恢复，权限需重新允许。另含更新日志排版、天气跳转系统天气、日历跨月补齐、记账自动分类规则、提醒自检、备份提醒、全 App 视觉统一、铃声集成入口。",
-  "size": 277101,
-  "sha256": "276eb2ebdd958502d9101e8964f5df3873e058da411036eb32ffdf8a1c83aa39"
+  "versionName": "1.1.013",
+  "versionCode": 57,
+  "buildDate": "12.27",
+  "apkUrl": "https://raw.githubusercontent.com/Event1900/dayfold-updates/main/yiri.apk.b64?v=57",
+  "notes": "Dayfold V1.1.013：铃声返回上一层与试听完整播放、权限可靠性清单逐项可跳过含自启动、通用设置瘦身、天气自动定位一次、列表换行与视觉无障碍统一。",
+  "size": 281197,
+  "sha256": "5ee2da422e75ecf74708edef6272e99e9a54adbbbdd9a09fe6618123ddfa5b10"
 }
