@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.010",
-  "versionCode": 54,
+  "versionName": "1.1.011",
+  "versionCode": 55,
   "buildDate": "12.26",
-  "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64?v=54",
-  "notes": "新增订阅模块（记账页「账单 / 订阅」切换）：订阅可增删改、暂停、取消，只预测和提醒、不自动入账，到期标记已缴费确认后才生成账单（或人工关联已有账单）并关闭本周期；统计区分本月预估扣款与月均摊，含未来 12 个月扣款图；今日页 7 天内有扣款时露下一笔，固定常用候选新增订阅。",
+  "apkUrl": "https://raw.githubusercontent.com/Event1900/yiri-updates/main/yiri.apk.b64?v=55",
+  "notes": "订阅页美观优化：卡片分层留白，未来12个月图细柱、月份间隔显示、月均线加标注、逐月折叠只显有扣款月份；详情分组留白、标签值对齐不折行、未来扣款近3次可展开、底部操作完整可见。功能口径不变。",
   "size": 273003,
-  "sha256": "1da9aea51f851f905afd084b475b57b7757963238b4d449afabc3ffb9f493726"
+  "sha256": "8c543f4f257d57b85ec40833a796fdca952ebbbe308129ef48ef6a93d0712f48"
 }
